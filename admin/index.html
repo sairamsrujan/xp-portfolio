@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'none'; form-action 'self'">
+<title>Portfolio editor</title>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="admin.css">
+<script type="module" src="admin.js"></script>
+</head>
+<body>
+<header class="top"><strong>Portfolio editor</strong><span id="state" role="status">Loading…</span>
+  <div class="top-act"><button type="button" id="discard" class="btn" hidden>Discard changes</button><button type="button" id="preview" class="btn">Preview</button><button type="button" id="publish" class="btn primary">Publish</button></div></header>
+<div class="shell"><nav id="tabs" aria-label="Sections"></nav><main id="view" tabindex="-1"></main></div>
+<dialog id="dlg"></dialog>
+<noscript><p>The editor needs JavaScript.</p></noscript>
+</body>
+</html>

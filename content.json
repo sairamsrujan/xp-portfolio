@@ -1,0 +1,174 @@
+{
+  "updated": "2026-12-24T00:00:00.000Z",
+  "profile": {
+    "name": "Srujan Routhu",
+    "role": "AI & Software Developer",
+    "tagline": "I build AI tools that show their evidence.",
+    "about": [
+      "I'm Srujan. I build machine learning systems and the software around them, mostly in Python and TypeScript.",
+      "A question runs through most of my projects: can you check what the model told you? PatchContext and RepoMind cite the exact commit or pull request behind an answer. AgriSaarthi gives no treatment advice when it isn't sure about a leaf. VeriDoc tests whether forgery detectors notice the edit or just the editor.",
+      "Open the projects to see how each one works. The source code is on GitHub."
+    ],
+    "email": "r.routhusrujan@gmail.com",
+    "github": "https://github.com/sairamsrujan",
+    "linkedin": "",
+    "location": "",
+    "photo": "",
+    "resume": ""
+  },
+  "projects": [
+    {
+      "name": "AgriSaarthi",
+      "summary": "Crop disease diagnosis and advice for farmers in Telugu, Hindi and English. Final-year project.",
+      "highlights": [
+        "Finds the crop and disease from one leaf photo, across tomato, potato and capsicum",
+        "Gives no treatment when confidence is low, and offers an expert instead",
+        "Answers farmers' questions only from government and university guides"
+      ],
+      "tags": ["Python", "ConvNeXt", "RAG", "FastAPI", "React"],
+      "repo": "https://github.com/sairamsrujan/agrisaarthi",
+      "demo": "",
+      "icon": "leaf",
+      "color": "#3f9b46",
+      "hidden": false
+    },
+    {
+      "name": "VeriDoc",
+      "summary": "Does a document-forgery detector see the edit, or just the AI editor? Research in progress.",
+      "highlights": [
+        "Pairs every AI edit with a null edit: the same editor, asked to change nothing",
+        "Defines an Editor Reliance Index to separate the two effects",
+        "Every reported number is read from a results file and checked in CI"
+      ],
+      "tags": ["Python", "Computer vision", "DINOv2", "Research"],
+      "repo": "https://github.com/sairamsrujan/veridoc",
+      "demo": "",
+      "icon": "shield",
+      "color": "#5b57c9",
+      "hidden": false
+    },
+    {
+      "name": "PatchContext",
+      "summary": "Ask why FastAPI is designed the way it is, and get answers backed by the actual commits, pull requests and issues.",
+      "highlights": [
+        "Indexes 9,123 GitHub records from 3.5 years of development history",
+        "Links every citation to the real GitHub page",
+        "Checks each answer with a two-stage hallucination guard before showing it"
+      ],
+      "tags": ["Python", "RAG", "Vector search", "Streamlit"],
+      "repo": "https://github.com/sairamsrujan/PatchContext",
+      "demo": "https://patchcontext-104976457352.us-central1.run.app",
+      "icon": "search",
+      "color": "#0f8f84",
+      "hidden": false
+    },
+    {
+      "name": "RepoMind",
+      "summary": "Ask any public GitHub repository why it evolved the way it did.",
+      "highlights": [
+        "Grounds answers in commits, pull requests, issues and reviews",
+        "Verifies that each cited source actually supports the claim",
+        "Measured 0.90 abstention accuracy on 150 questions with no answer in the history"
+      ],
+      "tags": ["Python", "RAG", "ChromaDB", "BM25", "Ollama"],
+      "repo": "https://github.com/sairamsrujan/RepoMind",
+      "demo": "",
+      "icon": "brain",
+      "color": "#c2478f",
+      "hidden": false
+    },
+    {
+      "name": "LabelForge",
+      "summary": "An AI-assisted data annotation platform that runs entirely on a laptop.",
+      "highlights": [
+        "Shows annotators the items the model is least sure about first",
+        "Reached target accuracy with 70 annotations instead of 130",
+        "Settles disagreements with trust-weighted voting and reports label quality with kappa"
+      ],
+      "tags": ["Python", "FastAPI", "Next.js", "ONNX", "Active learning"],
+      "repo": "https://github.com/sairamsrujan/labelforge",
+      "demo": "",
+      "icon": "tag",
+      "color": "#dd7a1f",
+      "hidden": false
+    },
+    {
+      "name": "GraphGuard",
+      "summary": "Does graph machine learning help catch fraud? Measured properly, the answer is mostly no.",
+      "highlights": [
+        "Trains on the past and tests on the future, on 203,769 Bitcoin and 590,540 card transactions",
+        "Tuned tree baselines beat graph neural networks on both datasets",
+        "Six hypotheses were tested and falsified, and all six are reported"
+      ],
+      "tags": ["Python", "Graph ML", "Fraud detection", "Research"],
+      "repo": "https://github.com/sairamsrujan/GraphGuard",
+      "demo": "",
+      "icon": "graph",
+      "color": "#c43d3d",
+      "hidden": false
+    },
+    {
+      "name": "Papers, Explained",
+      "summary": "Fifty-five landmark AI papers, explained and drawn as a wall of spines.",
+      "highlights": [
+        "Every figure rebuilt from the source PDF",
+        "Every number traceable to the paper it came from"
+      ],
+      "tags": ["TypeScript", "Education"],
+      "repo": "https://github.com/sairamsrujan/papers-explained",
+      "demo": "https://sairamsrujan.github.io/papers-explained/",
+      "icon": "book",
+      "color": "#2f6fd0",
+      "hidden": false
+    },
+    {
+      "name": "DocuMind AI",
+      "summary": "A document intelligence system that works fully offline.",
+      "highlights": [
+        "Sorts documents into 15 categories with a fine-tuned RoBERTa model",
+        "Extracts dates, amounts, emails and phone numbers",
+        "Answers questions about uploaded files using FAISS and a local LLM"
+      ],
+      "tags": ["Python", "RoBERTa", "FAISS", "Ollama", "Streamlit"],
+      "repo": "https://github.com/sairamsrujan/DocuMind-AI",
+      "demo": "",
+      "icon": "document",
+      "color": "#5a6b7d",
+      "hidden": false
+    },
+    {
+      "name": "ProfileDeck",
+      "summary": "A Chrome extension that runs several WhatsApp Web accounts in separate tabs of one profile. Not affiliated with WhatsApp or Meta.",
+      "highlights": [
+        "Gives each tab its own copy of the site's storage, including inside workers",
+        "Tests isolation end to end in a real browser"
+      ],
+      "tags": ["TypeScript", "Chrome extension", "Playwright"],
+      "repo": "https://github.com/sairamsrujan/profiledeck",
+      "demo": "",
+      "icon": "tabs",
+      "color": "#1c9a62",
+      "hidden": false
+    }
+  ],
+  "experience": [
+    {
+      "title": "Data Science Intern",
+      "organization": "Celebal Technologies",
+      "period": "2026",
+      "description": "Celebal Excellence Internship, Data Science track: weekly assignments, tasks and a final capstone project.",
+      "url": "https://github.com/sairamsrujan/celebal-excellence-internship"
+    }
+  ],
+  "education": [],
+  "skills": [
+    { "title": "AI & machine learning", "items": ["Retrieval-augmented generation", "Natural language processing", "Computer vision", "Active learning", "Graph machine learning"] },
+    { "title": "Languages & frameworks", "items": ["Python", "TypeScript", "FastAPI", "React", "Next.js", "Streamlit"] },
+    { "title": "Tools", "items": ["ChromaDB", "FAISS", "BM25", "Ollama", "ONNX", "Git & GitHub"] }
+  ],
+  "music": [],
+  "sites": {
+    "mac": { "repo": "sairamsrujan/retro-portfolio", "url": "https://sairamsrujan.github.io/retro-portfolio/", "wallpaper": "auto", "intro": true, "sound": true },
+    "xp": { "repo": "sairamsrujan/xp-portfolio", "url": "https://sairamsrujan.github.io/xp-portfolio/", "wallpaper": "meadow", "intro": true, "sound": true }
+  }
+}
